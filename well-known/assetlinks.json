@@ -1,1 +1,23 @@
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pingidentity.pingone",
+      "sha256_cert_fingerprints":
+        ["D7:B5:30:AD:B8:4A:02:2E:C1:28:17:5E:D9:F1:22:38:CC:1C:C6:7D:92:64:22:26:07:4B:5E:64:BA:A6:A0:79"]
+    }
+  }, 
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pingidentity.pingone",
+      "sha256_cert_fingerprints":
+        ["3D:30:B7:21:8E:5F:AF:F8:26:4E:E3:F1:B8:A8:82:9B:05:7A:EF:CE:93:52:A8:22:D3:02:69:75:B8:86:10:34"]
+    }
+  }
+]
